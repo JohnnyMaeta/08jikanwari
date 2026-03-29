@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "7a52a32d0716a631",
+    "type": "split",
+    "children": [
+      {
+        "id": "5865a09fc02fdbae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f21a8f7ae4b803ad",
+            "type": "leaf",
+            "state": {
+              "type": "csv-lite-view",
+              "state": {
+                "file": "３年２組時間割.csv"
+              },
+              "icon": "table",
+              "title": "３年２組時間割"
+            }
+          },
+          {
+            "id": "d0e643ee5ee3916e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ブッキング.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ブッキング"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "226d91038f4b0ea8",
+    "type": "split",
+    "children": [
+      {
+        "id": "c7abe743870e6d89",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "34fc9d5b2274e4b3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "b5dba86c2d577b01",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "1046231165808f87",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f6a3b750dd97dc40",
+    "type": "split",
+    "children": [
+      {
+        "id": "532ab217f1fff2a6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ba07dda3948c9a18",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "提案.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "提案へのバックリンク"
+            }
+          },
+          {
+            "id": "d2b64d8d84a97dd0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "提案.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "提案からのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "fe5ac7eba7133553",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "5120b61a3ed8f3e4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "9315f9a260cd9984",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "提案.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "提案のアウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新規ベースを作成": false,
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false
+    }
+  },
+  "active": "d0e643ee5ee3916e",
+  "lastOpenFiles": [
+    "全校時間割一覧.md",
+    "提案.md",
+    "板谷_配置表.csv",
+    "編成ルール.md",
+    "ブッキング.md",
+    "笹_配置表.csv",
+    "無題のファイル.base",
+    "４年１組時間割.csv",
+    "特別教室等割り当て表.md",
+    "check_out.txt",
+    "fix_alloc.py",
+    "前多_配置表.csv",
+    "３年２組時間割.csv",
+    "４年２組時間割.csv",
+    "５年１組時間割.csv",
+    "結果.md",
+    "結果_old.md",
+    "アーカイブ/特別教室等割り当て表_old.md",
+    "無題のファイル.canvas",
+    "無題のファイル 1.canvas",
+    "特別教室割り当て表.md"
+  ]
+}
